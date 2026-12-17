@@ -38,7 +38,7 @@ advance what counts as a result. The point is the process, not a headline.
 
 - **[Exoplanet search in TESS data](https://github.com/Nearik42/exoplanet-search-tess)** –
   astrophysics. One week from the first papers to a search of 1,050 stars; the main run went
-  to a rented eight-core cloud server and took 100 minutes for EUR 0.35. Injection tests then showed what the first pipeline missed, and a vetting
+  to a rented eight-core cloud server and took under two hours for well under one euro. Injection tests then showed what the first pipeline missed, and a vetting
   classifier was trained and rejected against a bar set beforehand. No planet confirmed;
   all of it documented.
 - **[Antimicrobial peptides with ESM-2](https://github.com/Nearik42/amp-discovery-esm2)** –
