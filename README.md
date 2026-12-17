@@ -33,7 +33,12 @@ The same way of working, tested where a wrong result looks like a discovery.
 - **[Exoplanet search in TESS data](https://github.com/Nearik42/exoplanet-search-tess)** –
   searched 1,050 M dwarfs: 35 candidates, all false positives; a calibration test then showed
   how much the first pipeline missed, and what changed as a result.
-- **ExoExplorer** – browse 6,000+ exoplanets from NASA data: [exo-explorer.com](https://exo-explorer.com)
+- **[Antimicrobial peptides with ESM-2](https://github.com/Nearik42/amp-discovery-esm2)** –
+  screens public metagenomes from extreme environments with a protein language model. Model
+  card with frozen benchmarks and known weaknesses; no candidate has been tested in a lab, and
+  the repository says so.
+- **[ExoExplorer](https://github.com/Nearik42/exo-explorer)** – browse 6,000+ exoplanets from
+  NASA data: [exo-explorer.com](https://www.exo-explorer.com)
 
 ## How I work
 
